@@ -1,4 +1,3 @@
-ok
 you should initial front-end and back-end separatly
 
 for back-end --->
